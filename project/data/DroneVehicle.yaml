@@ -1,0 +1,11 @@
+path: datasets/DroneVehicle
+train_rgb: datasets/DroneVehicle/visible/train
+val_rgb: datasets/DroneVehicle/visible/test
+train_ir: datasets/DroneVehicle/infrared/train
+val_ir: datasets/DroneVehicle/infrared/test
+
+# number of classes
+nc: 5
+
+# class names
+names: ['car', 'truck', 'bus', 'van', 'freight_car']

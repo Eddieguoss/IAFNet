@@ -1,0 +1,11 @@
+path: datasets/MOD
+train_rgb: datasets/MOD/visible/train
+val_rgb: datasets/MOD/visible/test
+train_ir: datasets/MOD/infrared/train
+val_ir: datasets/MOD/infrared/test
+
+# number of classes
+nc: 1
+
+# class names
+names: ['obstacle']

@@ -1,0 +1,11 @@
+path: datasets/LLVIP
+train_rgb: datasets/LLVIP/visible/train
+val_rgb: datasets/LLVIP/visible/test
+train_ir: datasets/LLVIP/infrared/train
+val_ir: datasets/LLVIP/infrared/test
+
+# number of classes
+nc: 1
+
+# class names
+names: ['Person']
